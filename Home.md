@@ -4,13 +4,6 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 
 The class is taught flipped classroom style, where the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the ***Before week 1*** lecture to learn more.
 
----
-> **IMPORTANT COVID-19 INFORMATION** 
-> * Please read this plan for running the class in the age of COVID-19 ***before showing up in class***. 
->   - [Link to **IMPORTANT COVID-19 INFORMATION** here](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2020/blob/master/lectures/COVID-update-1.ipynb).
-
----
-
 **Assignments**
 * Here, you will find the links to the class assignments once released.
 
