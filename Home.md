@@ -1,6 +1,6 @@
 **Intro**
 
-Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](http://kurser.dtu.dk/course/02805) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
+Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](https://kurser.dtu.dk/course/2021-2022/02805) offered by the [Technical University of Denmark](http://www.dtu.dk). This is the main page, where you can access the weekly exercises. If you take a look in the side-bar, you can read about the administrative details (including a very useful course overview), assignments, books, and more.
 
 The class is taught flipped classroom style, where the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the ***Before week 1*** lecture to learn more.
 
