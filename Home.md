@@ -4,6 +4,9 @@ Welcome to the wiki for the course [_Social graphs and interactions_ (02805)](ht
 
 The class is taught flipped classroom style, where the lecture and homework elements of a course are reversed. You'll be able to view short video lectures before (or during) the class session, so in-class time can be devoted to exercises, projects, or discussions. Check out the ***Before week 1*** lecture to learn more.
 
+**Slack Workspace**
+[Here](https://join.slack.com/t/socialgraphs2021/shared_invite/zt-v36z6fgm-sAsO8fNH_mH3DalsqZwxiw) you can find the Slack Workspace!
+
 **Assignments**
 * Here, you will find the links to the class assignments once released.
 
