@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 * [Here](https://join.slack.com/t/socialgraphs2021/shared_invite/zt-v36z6fgm-sAsO8fNH_mH3DalsqZwxiw) you can find the Slack Workspace!
 
 **Assignments**
-* Assignment 1 can be found **[here]()**. Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself.
+* Assignment 1 can be found **[here](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/assignments/Assignment1.ipynb)**. Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself.
 
 **Lectures**
 * **[Before week 1](https://nbviewer.jupyter.org/github/SocialComplexityLab/socialgraphs2021/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.  
