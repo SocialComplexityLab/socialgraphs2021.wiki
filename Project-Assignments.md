@@ -2,9 +2,11 @@
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off what you can do. 
 
-This year, you should find a dataset from a Wiki source, but remember to work with something that interests you - that way the project will be much more fun to work on. 
+You should find a dataset from a Wiki source, but remember to work with something that interests you - that way the project will be much more fun to work on - you'll be able to use the methods from the class to learn new things about a topic you care about.
 
-Here, are some example of Wiki datasets that it might be fun to work with
+Of course you can use your own dataset to re-do the analyses you've seen in class, but we also hope that you'll use your knowledge of the data to come up with new analyses, where you combine the methods you've learned in new ways, or use methods from other classes to understand networks and text.
+
+Below are some examples of Wiki datasets that it might be fun to work with
 
 * Specialized wikis for whatever you're into. E.g. 
    * [Wookiepedia](http://starwars.wikia.com/wiki/Main_Page)
@@ -18,15 +20,14 @@ You will be working together in groups just as for the first two assignments.
 
 ## Project Assignment A 
 
-The first part of the final project is **a 3 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs, Anna, and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following:
+The first part of the final project is **a 2 minute movie**, which should explain the central idea/concept that you will investigate in your final project. You're making the movie so that the TAs, Anna, and I can give you feedback, and so that other groups can 'steal' your ideas (and you can steal ideas from them). The movie must contain the following:
 
 * An explanation of the central idea behind your final project (what is the idea?, why is it interesting? which datasets did you need to explore the idea?, how did you download them)
 * An outline on the elements you'll need to get to your goal & the implementation plan..  
 * A walk-through of your preliminary data-analysis, addressing
-  - What is the total size of your data? (MB, number of rows, number of variables, etc.)
+  - What is the total size of your data? (MB, number of pages, other variables, etc.)
   - What is the network you will be analyzing? (number of nodes? number of links?, degree distributions, what are node attributes?, etc.)
-  - What is the text you will be analyzing?
-  - How will you tie the two together?
+
 
 But other than that, there are no constraints on the video format. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
@@ -57,7 +58,7 @@ The website should be self-contained and tell the story of your dataset without 
 * There should be download options for data sets (so the user can play around).
 * You must link to the _Explainer Notebook_ (more details below) that explains the details of your analysis (including all of the machine learning, the model selection, etc). You can achieve this with a link to an IPython notebook displaying on the [nbviewer](http://nbviewer.jupyter.org/).
 
-For hosting, I recommend using your DTU website or [github pages](https://pages.github.com/).
+For hosting, we recommend using your DTU website or [github pages](https://pages.github.com/).
 
 ## More on the explainer notebook
 
