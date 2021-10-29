@@ -31,7 +31,7 @@ The first part of the final project is **a 2 minute movie**, which should explai
 
 But other than that, there are no constraints on the video format. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
 
-I've put some example videos here for your viewing pleasure https://github.com/suneman/socialgraphs2016/wiki/Videos
+I've put some example videos [here](https://github.com/SocialComplexityLab/socialgraphs2021/wiki/Videos) for your viewing pleasure.
 
 > Handing in the assignment: Simply upload your video to [youtube](http://youtube.com/) (the higher the resolution the better) and submit the link to [peergrade](http://peergrade.io/).
 > 
