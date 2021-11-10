@@ -2,7 +2,7 @@
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset. We've been working on understanding networks and natural language processing, so the idea is to find a dataset to analyze that will let you show off what you can do. 
 
-You should find a dataset from a Wiki source, but remember to work with something that interests you - that way the project will be much more fun to work on - you'll be able to use the methods from the class to learn new things about a topic you care about.
+**You should find a dataset from a Wiki source**, but remember to work with something that interests you - that way the project will be much more fun to work on - you'll be able to use the methods from the class to learn new things about a topic you care about.
 
 Of course you can use your own dataset to re-do the analyses you've seen in class, but we also hope that you'll use your knowledge of the data to come up with new analyses, where you combine the methods you've learned in new ways, or use methods from other classes to understand networks and text.
 
@@ -17,6 +17,9 @@ Below are some examples of Wiki datasets that it might be fun to work with
    * Etc, etc.
  
 You will be working together in groups just as for the first two assignments.
+
+**Note 1**: You are allowed to use secondary data sources to enrich your Wiki data. However, your **primary** data source should be a Wiki.
+**Note 2**: If the resulting network you want to analyse is big (in the order of thousands nodes) you are more likely to find interesting patterns in your data. If it is small (in the order of hundreds nodes) we expect you to compensate the possible lack of complex patterns/structure with other types of analysis, e.g., more in depth text analysis, deeper characterisation of nodes and connections, etc.
 
 ## Project Assignment A 
 
