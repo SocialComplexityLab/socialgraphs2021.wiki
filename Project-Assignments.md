@@ -19,6 +19,7 @@ Below are some examples of Wiki datasets that it might be fun to work with
 You will be working together in groups just as for the first two assignments.
 
 **Note 1**: You are allowed to use secondary data sources to enrich your Wiki data. However, your **primary** data source should be a Wiki.
+
 **Note 2**: If the resulting network you want to analyse is big (in the order of thousands nodes) you are more likely to find interesting patterns in your data. If it is small (in the order of hundreds nodes) we expect you to compensate the possible lack of complex patterns/structure with other types of analysis, e.g., more in depth text analysis, deeper characterisation of nodes and connections, etc.
 
 ## Project Assignment A 
