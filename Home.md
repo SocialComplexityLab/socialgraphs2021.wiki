@@ -12,7 +12,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 * Assignment 2 can be found **[here](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/assignments/Assignment2.ipynb)**. Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself and GitHub. **Peergrading is back!** We fixed the issue with the peer review and the period will start on Friday, Nov. the 5th at 00:01. The deadline for peer reviews has been extended to **Friday, Nov. the 12th at 23:59**.
 * Project Assignment A: **Peergrade Project Assignment A is now open for submissions**. The deadline for submission is **Tomorrow (Tuesday, Nov the 16th at 23.59)**! To submit:
     * Option a: submit the link to the platform (e.g., Youtube etc.) where your video is located and make sure it is visible.
-    * Option b: if you still have issues with copyrights you can either submit a link to personal drives (e.g., Dropbox, etc.) or try to directly submit the video (not sure if it would be too big for peergrade but you can try).
+    * Option b: if you still have issues with copyrights you can either submit a link to personal drives (e.g., Dropbox, etc.) or try to directly submit the video (note that this case might not always work as the file might be too big for Peergrade).
 
 
 **Lectures**
