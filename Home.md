@@ -13,6 +13,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 * Project Assignment A: **Peergrade Project Assignment A is now open for submissions**. The deadline for submission is **Tomorrow (Tuesday, Nov the 16th at 23.59)**! To submit:
     * Option a: submit the link to the platform (e.g., Youtube etc.) where your video is located and make sure it is visible.
     * Option b: if you still have issues with copyrights you can either submit a link to personal drives (e.g., Dropbox, etc.) or try to directly submit the video (note that this case might not always work as the file might be too big for Peergrade).
+* Project Assignment B: [**Evaluations are out!**](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/files/AssignmentB_GroupsEvalAnonym.pdf)
 
 
 **Lectures**
