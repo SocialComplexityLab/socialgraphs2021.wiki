@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 **Slack Workspace**
 * [Here](https://join.slack.com/t/socialgraphs2021/shared_invite/zt-v36z6fgm-sAsO8fNH_mH3DalsqZwxiw) you can find the Slack Workspace!
-
+<!---
 **Assignments**
 * Assignment 1 can be found **[here](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/assignments/Assignment1.ipynb)**. Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself. [**Evaluations are out!**](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/files/Assignment1_GroupsEvalAnonym.pdf)
 * Assignment 2 can be found **[here](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/assignments/Assignment2.ipynb)**. Due date, instructions for how to hand in, etc. can be viewed inside the assignment itself and GitHub. [**Evaluations are out!**](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/files/Assignment2_GroupsEvalAnonym.pdf)
@@ -14,6 +14,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
     * Option a: submit the link to the platform (e.g., Youtube etc.) where your video is located and make sure it is visible.
     * Option b: if you still have issues with copyrights you can either submit a link to personal drives (e.g., Dropbox, etc.) or try to directly submit the video (note that this case might not always work as the file might be too big for Peergrade).
 * Project Assignment B: [**Evaluations are out!**](https://github.com/SocialComplexityLab/socialgraphs2021/blob/main/files/AssignmentB_GroupsEvalAnonym.pdf)
+--->
 
 
 **Lectures**
